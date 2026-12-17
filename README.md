@@ -2,7 +2,9 @@
 
 ![Pinball Gator poster](images/poster.png)
 
-A ZX Spectrum 128K version of **Pinball Gator**, the Game Boy pinball game by HAL Laboratory (1989). Spectrum version by **MmmPT**, 2026.
+Based on the original Game Boy classic, adapted and enhanced for the ZX Spectrum 128K.
+
+**[Visit the Pinball Gator website](https://mmmpt.github.io/pinball-gator-zx-spectrum/)**
 
 Three table zones, three bonus stages, AY music and sound effects — and one hungry gator!
 
@@ -51,7 +53,7 @@ Explore the three bonus stages, earn extra balls, hit the flashing heart for a s
 
 ## Credits
 
-- ZX Spectrum version: **MmmPT (2026)**.
+- ZX Spectrum adaptation and enhancements: **MmmPT (2026)**.
 - Loading screen: **Mário Viegas**.
 - Programming with AI assistance.
 - Original Game Boy game: HAL Laboratory (1989).
