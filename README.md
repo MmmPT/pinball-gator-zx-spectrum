@@ -1,0 +1,57 @@
+# Pinball Gator for the ZX Spectrum 128K
+
+![Pinball Gator poster](images/poster.png)
+
+A ZX Spectrum 128K version of **Pinball Gator**, the Game Boy pinball game by HAL Laboratory (1989). Spectrum version by **MmmPT**, 2026.
+
+Three table zones, three bonus stages, AY music and sound effects — and one hungry gator!
+
+## Download
+
+- [TAP tape image](release/pinball_gator.tap)
+- [SNA snapshot](release/pinball_gator.sna)
+- [Z80 source (sjasmplus)](release/pinball_gator.asm)
+- [Loading screen](release/loading.scr)
+
+Requires a ZX Spectrum 128K, +2, +2A or +3. Not compatible with 48K machines.
+
+## Loading
+
+Select Tape Loader on the 128K/+2 or Loader on the +2A/+3. Press PLAY and then any key once the loading screen is complete.
+
+## Menu
+
+- **1** Keyboard
+- **2** Kempston joystick
+- **0** Play
+- **Z / X** Level select (main menu only)
+
+## Controls
+
+| Action | Keyboard | Kempston |
+|---|---|---|
+| Left flipper | Q | Left |
+| Right flipper | P | Fire |
+| Launch (hold to charge) | A | Down |
+| Nudge | Space | Up |
+| Pause | H | |
+| Return to main menu | Y | |
+
+## Screenshots
+
+| Main table | Upper zone |
+|---|---|
+| ![Main table](images/main_table.png) | ![Upper zone](images/upper_zone.png) |
+| **Top** | **Bonus stage 3** |
+| ![Top](images/top.png) | ![Bonus stage 3](images/bonus_stage_3.png) |
+
+## How to play
+
+Explore the three bonus stages, earn extra balls, hit the flashing heart for a skill shot and trigger Gator Frenzy for double points. Be careful not to tilt the table!
+
+## Credits
+
+- ZX Spectrum version: **MmmPT (2026)**.
+- Loading screen: **Mário Viegas**.
+- Programming with AI assistance.
+- Original Game Boy game: HAL Laboratory (1989).
