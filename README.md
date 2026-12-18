@@ -28,7 +28,7 @@ Select Tape Loader on the 128K/+2 or Loader on the +2A/+3. Press PLAY and then a
 - **1** Keyboard
 - **2** Kempston joystick
 - **0** Play
-- **Z / X** Level select (main menu only)
+- **Z, then X** — Level select (press Z followed by X on the main menu)
 
 ## Controls
 
