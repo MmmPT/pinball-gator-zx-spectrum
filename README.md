@@ -10,8 +10,10 @@ Three table zones, three bonus stages, AY music and sound effects — and one hu
 
 ## Download
 
-- [TAP tape image](release/pinball_gator.tap)
-- [SNA snapshot](release/pinball_gator.sna)
+[Release v1.0](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/tag/v1.0)
+
+- [TAP tape image](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/download/v1.0/pinball_gator.tap)
+- [SNA snapshot](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/download/v1.0/pinball_gator.sna)
 - [Z80 source (sjasmplus)](release/pinball_gator.asm)
 - [Loading screen](release/loading.scr)
 
