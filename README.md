@@ -10,12 +10,20 @@ Three table zones, three bonus stages, AY music and sound effects — and one hu
 
 ## Download
 
-[Release v1.0](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/tag/v1.0)
+[Latest release v1.1](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/tag/v1.1)
 
-- [TAP tape image](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/download/v1.0/pinball_gator.tap)
-- [SNA snapshot](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/download/v1.0/pinball_gator.sna)
+- [TAP tape image](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/download/v1.1/pinball_gator.tap)
+- [SNA snapshot](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/download/v1.1/pinball_gator.sna)
 - [Z80 source (sjasmplus)](release/pinball_gator.asm)
 - [Loading screen](release/loading.scr)
+
+[Previous release v1.0](https://github.com/MmmPT/pinball-gator-zx-spectrum/releases/tag/v1.0)
+
+## Changelog
+
+### v1.1 — 18 December 2026
+
+- **Bug fix – Ball stuck near the launch gate:** Fixed an issue where the ball could become stuck next to the closed launch gate. The game now automatically pushes the ball towards the centre of the table after a couple of seconds, without requiring the player to nudge it.
 
 Requires a ZX Spectrum 128K, +2, +2A or +3. Not compatible with 48K machines.
 

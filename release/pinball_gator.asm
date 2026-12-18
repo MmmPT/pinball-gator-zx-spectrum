@@ -662,7 +662,7 @@ stuck_check:
         ld hl,stuckt
         dec (hl)
         ret nz
-        ld (hl),150
+        ld (hl),100             ; (~2 s entre amostras)
         ld a,(posx+1)
         ld hl,lastx
         sub (hl)
@@ -679,9 +679,8 @@ stuck_check:
         ld hl,fl_state+1        ; (no GB pode ficar ali o tempo que quiseres)
         or (hl)
         jr nz,.moved
-        ld hl,-$0200            ; toque para cima
-        ld (vely),hl
-.moved: ld a,(posx+1)
+        jp stuck_kick           ; toque para cima e para o meio (so para cima, a
+.moved: ld a,(posx+1)           ; bola encostada a porta do lancador voltava ao mesmo sitio)
         ld (lastx),a
         ld a,(posy+1)
         ld (lasty),a
@@ -7661,6 +7660,34 @@ wb_r243:
         push af
         jp pins_r229
         ASSERT $ <= mask+243*32+32
+        ORG mask+244*32+24
+stuck_kick:                     ; (banco 0, a jogar na mesa)
+        ld hl,-$0200
+        ld (vely),hl
+        jr sk_r245
+        ASSERT $ <= mask+244*32+32
+        ORG mask+245*32+24
+sk_r245:
+        ld a,(posx+1)
+        cp 8+80
+        jr sk_r246
+        ASSERT $ <= mask+245*32+32
+        ORG mask+246*32+24
+sk_r246:
+        ld hl,-$0120            ; do lado direito: para a esquerda
+        jr nc,sk_r248
+        jr sk_r247
+        ASSERT $ <= mask+246*32+32
+        ORG mask+247*32+24
+sk_r247:
+        ld hl,$0120             ; do lado esquerdo: para a direita
+        jr sk_r248
+        ASSERT $ <= mask+247*32+32
+        ORG mask+248*32+24
+sk_r248:
+        ld (velx),hl
+        jp stuck_check.moved
+        ASSERT $ <= mask+248*32+32
         ORG main_hi_end0
 main_hi_end:
         ASSERT main_hi_end <= mask+320*32
